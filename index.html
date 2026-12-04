@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Aria Nawshin Ashka — CSE undergraduate at MIST working across AI, cybersecurity, systems, and automation.">
+  <meta name="theme-color" content="#090b10">
+  <meta property="og:title" content="Aria Nawshin Ashka — Portfolio">
+  <meta property="og:description" content="AI, cybersecurity, systems, and research.">
+  <meta property="og:type" content="website">
+  <title>Aria Nawshin Ashka — AI, Security & Systems</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="#top" aria-label="Aria Nawshin Ashka, home">
+      <span class="brand-mark" aria-hidden="true">AA</span>
+      <span class="brand-name">Aria Nawshin Ashka</span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+      <span class="sr-only">Open navigation</span>
+      <span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation" data-nav>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#research">Research</a>
+      <a href="#leadership">Leadership</a>
+      <a class="nav-cta" href="#contact">Connect</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span>CSE undergraduate at MIST</p>
+        <h1 id="hero-title">Building intelligent systems that move from <span>ideas to impact.</span></h1>
+        <p class="hero-lede">I’m Aria Nawshin Ashka — exploring the intersection of AI, cybersecurity, data, and dependable software through research and hands-on engineering.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore my work</a>
+          <a class="button button-secondary" href="https://github.com/ashka12-del" target="_blank" rel="noreferrer">View GitHub</a>
+        </div>
+        <ul class="hero-meta" aria-label="Areas of focus">
+          <li>AI / ML</li>
+          <li>Cybersecurity</li>
+          <li>Systems</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="Technical profile: research, intelligence, security, and systems">
+        <div class="orbit orbit-one" aria-hidden="true"></div>
+        <div class="orbit orbit-two" aria-hidden="true"></div>
+        <div class="profile-core">
+          <span class="core-kicker">FOCUS</span>
+          <strong>Build.<br>Research.<br>Secure.</strong>
+        </div>
+        <span class="node node-ai">AI</span>
+        <span class="node node-data">DATA</span>
+        <span class="node node-sec">SEC</span>
+        <span class="node node-dev">DEV</span>
+        <div class="signal-card">
+          <span class="signal-label">CURRENT SIGNAL</span>
+          <span class="signal-value"><i></i> Cybersecurity research</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section split-section" id="about" aria-labelledby="about-title">
+      <div class="section-heading reveal">
+        <p class="section-index">01 / About</p>
+        <h2 id="about-title">Curious across disciplines.<br>Grounded in building.</h2>
+      </div>
+      <div class="about-copy reveal">
+        <p class="large-copy">My work moves between models, machines, and the systems connecting them.</p>
+        <p>I’m a Computer Science and Engineering undergraduate at the Military Institute of Science and Technology (MIST). I care about turning complex technical ideas into useful, resilient solutions — whether that means experimenting with LLM agents, designing a resource manager, building embedded interfaces, or investigating security problems.</p>
+        <div class="focus-grid" aria-label="Specialist interests">
+          <span>Agentic AI</span><span>LLMs</span><span>Workflow automation</span><span>Data science</span><span>DevOps</span><span>Cybersecurity</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="section-heading horizontal reveal">
+        <div>
+          <p class="section-index">02 / Selected work</p>
+          <h2 id="work-title">Projects across intelligence, interfaces, and infrastructure.</h2>
+        </div>
+        <p>A selection of systems I’ve designed, developed, or contributed to.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card reveal">
+          <div class="showcase-copy">
+            <div class="project-topline"><span class="project-number">A</span><span class="project-status">Robotics interface</span></div>
+            <div class="project-content">
+              <h3>Kinetrix Arm</h3>
+              <p>A control interface for a six-joint robotic arm, with live telemetry, manual jogging, recorded positions, autonomous motion sequences, welder control, safety states, and Teensy TCP/Ethernet communication.</p>
+              <ul class="tag-list"><li>UI engineering</li><li>TCP/Ethernet</li><li>Teensy</li><li>Robotics</li></ul>
+              <button class="project-link gallery-trigger" type="button" data-gallery="kinetrix">View UI</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="showcase-copy">
+            <div class="project-topline"><span class="project-number">B</span><span class="project-status">IoT monitoring</span></div>
+            <div class="project-content">
+              <h3>NeuroGoru</h3>
+              <p>A smart livestock safety prototype combining an ESP32, GPS, temperature and motion sensing, local Wi-Fi communication, telemetry history, alerts, and a configurable virtual fence.</p>
+              <ul class="tag-list"><li>ESP32</li><li>GPS telemetry</li><li>Virtual fence</li><li>Desktop UI</li></ul>
+              <button class="project-link gallery-trigger" type="button" data-gallery="neurogoru">View UI</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-topline"><span class="project-number">C</span><span class="project-status">AI system</span></div>
+          <div class="project-graphic graphic-nova" aria-hidden="true"><span></span><i></i><b></b></div>
+          <div class="project-content">
+            <h3>Nova AI</h3>
+            <p>An AI-focused system exploring intelligent assistance and practical human–AI workflows.</p>
+            <ul class="tag-list"><li>Artificial intelligence</li><li>LLMs</li><li>Automation</li></ul>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-topline"><span class="project-number">D</span><span class="project-status">Language tools</span></div>
+          <div class="project-content">
+            <h3>MiniC + MiniSQL</h3>
+            <p>Compact language and query-system work focused on parsing, execution, and core compiler concepts.</p>
+            <ul class="tag-list"><li>Compilers</li><li>Parsing</li><li>Databases</li></ul>
+          </div>
+        </article>
+
+        <article class="project-card project-wide reveal">
+          <div class="project-topline"><span class="project-number">E</span><span class="project-status">Predictive systems</span></div>
+          <div class="project-content">
+            <h3>Predictive Exam-Aware Resource Manager</h3>
+            <p>A resource-management concept that anticipates exam-driven demand and adapts allocation accordingly.</p>
+            <ul class="tag-list"><li>Prediction</li><li>Resource management</li><li>Systems design</li></ul>
+          </div>
+          <div class="mini-chart" aria-label="Illustrative adaptive resource curve"><i></i><i></i><i></i><i></i><i></i><i></i><span>adaptive allocation</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section research-section" id="research" aria-labelledby="research-title">
+      <div class="research-intro reveal">
+        <p class="section-index">03 / Research</p>
+        <h2 id="research-title">Learning by asking harder questions.</h2>
+        <p>Research gives me room to test assumptions, work carefully with evidence, and turn open-ended problems into structured inquiry.</p>
+      </div>
+
+      <div class="research-list">
+        <article class="research-item reveal">
+          <div class="research-meta"><span>Conference paper</span><span class="pill">Accepted & presented</span></div>
+          <h3>OrdinalFed</h3>
+          <p>Ordinal-aware federated aggregation for diabetic-retinopathy grading, accepted and presented at the 12th IEEE WIECON-ECE 2026. Publication is pending.</p>
+          <a class="certificate-link" href="assets/certificates/ieee-wiecon-ece-2026.jpg" target="_blank" rel="noreferrer">
+            <img class="certificate-image" src="assets/certificates/ieee-wiecon-ece-2026.jpg" alt="IEEE WIECON-ECE 2026 certificate of presentation for the OrdinalFed paper" loading="lazy">
+            <span>View presentation certificate</span>
+          </a>
+        </article>
+        <article class="research-item reveal">
+          <div class="research-meta"><span>Current work</span><span class="pill pill-active">Ongoing</span></div>
+          <h3>Cybersecurity research</h3>
+          <p>Active research exploring cybersecurity questions and resilient digital systems.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section leadership-section" id="leadership" aria-labelledby="leadership-title">
+      <div class="section-heading reveal">
+        <p class="section-index">04 / Leadership & community</p>
+        <h2 id="leadership-title">Technical work is a team sport.</h2>
+      </div>
+      <div class="leadership-grid">
+        <article class="lead-card reveal">
+          <span class="lead-icon" aria-hidden="true">R&amp;D</span>
+          <p class="lead-label">Leadership</p>
+          <h3>Executive Director, Research & Development</h3>
+          <p>MIST Cyber Security Club</p>
+        </article>
+        <article class="lead-card achievement reveal">
+          <a class="certificate-link certificate-link-compact" href="assets/certificates/bcs-ctf-2026.png?v=2" target="_blank" rel="noreferrer">
+            <img class="certificate-image" src="assets/certificates/bcs-ctf-2026.png?v=2" alt="BCS CTF 2026 certificate showing global team rank 8" loading="lazy">
+            <span>View participation certificate</span>
+          </a>
+          <span class="rank">08</span>
+          <p class="lead-label">Global rank</p>
+          <h3>BCS CTF 2026</h3>
+          <p>Global team rank #8 in the 48-hour BCS CTF cybersecurity competition.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-copy reveal">
+        <p class="section-index">05 / Connect</p>
+        <h2 id="contact-title">Let’s build something thoughtful.</h2>
+        <p>I’m always interested in research, ambitious technical ideas, and conversations at the intersection of AI and security.</p>
+      </div>
+      <div class="contact-links reveal">
+        <a href="mailto:thearianawshin@gmail.com"><span>Email</span><span>thearianawshin@gmail.com</span></a>
+        <a href="https://www.linkedin.com/in/aria-ashka-a87b2a395/" target="_blank" rel="noreferrer"><span>LinkedIn</span><span>Profile</span></a>
+        <a href="https://github.com/ashka12-del" target="_blank" rel="noreferrer"><span>GitHub</span><span>Profile</span></a>
+        <a href="https://github.com/ashka12-del/personal_portfolio" target="_blank" rel="noreferrer"><span>Portfolio source</span><span>Repository</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span data-year></span> Aria Nawshin Ashka</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <dialog class="ui-gallery" data-gallery-dialog aria-labelledby="gallery-title">
+    <div class="gallery-shell">
+      <header class="gallery-header">
+        <div>
+          <p class="section-index">Project interface</p>
+          <h2 id="gallery-title" data-gallery-title>UI gallery</h2>
+        </div>
+        <button class="gallery-close" type="button" data-gallery-close>Close</button>
+      </header>
+      <div class="gallery-stage">
+        <img src="" alt="" data-gallery-image>
+      </div>
+      <div class="gallery-footer">
+        <p data-gallery-caption></p>
+        <div class="gallery-controls">
+          <button type="button" data-gallery-previous>Previous</button>
+          <span data-gallery-count aria-live="polite"></span>
+          <button type="button" data-gallery-next>Next</button>
+        </div>
+      </div>
+      <div class="gallery-thumbnails" data-gallery-thumbnails aria-label="Choose a UI screenshot"></div>
+    </div>
+  </dialog>
+</body>
+</html>
