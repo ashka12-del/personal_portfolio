@@ -8,6 +8,14 @@
   <meta property="og:title" content="Aria Nawshin Ashka — Portfolio">
   <meta property="og:description" content="AI, cybersecurity, systems, and research.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ashka12-del.github.io/personal_portfolio/">
+  <meta property="og:image" content="https://ashka12-del.github.io/personal_portfolio/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aria Nawshin Ashka — AI, Security & Systems">
+  <meta name="twitter:image" content="https://ashka12-del.github.io/personal_portfolio/assets/og-image.png">
+  <link rel="canonical" href="https://ashka12-del.github.io/personal_portfolio/">
   <title>Aria Nawshin Ashka — AI, Security & Systems</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
@@ -44,6 +52,7 @@
         <p class="hero-lede">I’m Aria Nawshin Ashka — exploring the intersection of AI, cybersecurity, data, and dependable software through research and hands-on engineering.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#work">Explore my work</a>
+          <a class="button button-secondary" href="assets/Aria_Nawshin_Ashka_CV.pdf" download>Download CV</a>
           <a class="button button-secondary" href="https://github.com/ashka12-del" target="_blank" rel="noreferrer">View GitHub</a>
         </div>
         <ul class="hero-meta" aria-label="Areas of focus">
@@ -52,34 +61,31 @@
           <li>Systems</li>
         </ul>
       </div>
-
-      <div class="hero-visual reveal" aria-label="Technical profile: research, intelligence, security, and systems">
-        <div class="orbit orbit-one" aria-hidden="true"></div>
-        <div class="orbit orbit-two" aria-hidden="true"></div>
-        <div class="profile-core">
-          <span class="core-kicker">FOCUS</span>
-          <strong>Build.<br>Research.<br>Secure.</strong>
-        </div>
-        <span class="node node-ai">AI</span>
-        <span class="node node-data">DATA</span>
-        <span class="node node-sec">SEC</span>
-        <span class="node node-dev">DEV</span>
-        <div class="signal-card">
-          <span class="signal-label">CURRENT SIGNAL</span>
-          <span class="signal-value"><i></i> Cybersecurity research</span>
-        </div>
-      </div>
     </section>
 
     <section class="section split-section" id="about" aria-labelledby="about-title">
       <div class="section-heading reveal">
         <h2 id="about-title">About</h2>
+        <img class="about-photo" src="assets/profile.jpg" alt="Portrait of Aria Nawshin Ashka" width="640" height="800" onerror="this.remove()">
       </div>
       <div class="about-copy reveal">
         <p class="large-copy">My work moves between models, machines, and the systems connecting them.</p>
         <p>I’m a Computer Science and Engineering undergraduate at the Military Institute of Science and Technology (MIST). I care about turning complex technical ideas into useful, resilient solutions — whether that means experimenting with LLM agents, designing a resource manager, building embedded interfaces, or investigating security problems.</p>
-        <div class="focus-grid" aria-label="Specialist interests">
-          <span>Agentic AI</span><span>LLMs</span><span>Workflow automation</span><span>Data science</span><span>DevOps</span><span>Cybersecurity</span>
+        <div class="about-detail">
+          <h3 class="about-subhead">Education</h3>
+          <ul class="edu-list">
+            <li><strong>Bachelor of Science in Computer Science and Engineering</strong><span>Military Institute of Science and Technology (MIST)</span></li>
+            <li><strong>Higher Secondary Certificate (HSC), Science</strong><span>Holy Cross College, Dhaka &middot; Mar 2021 &ndash; Apr 2023 &middot; GPA 5.00 &middot; Scholarship recipient</span></li>
+            <li><strong>Secondary School Certificate (SSC)</strong><span>Holy Cross Girls High School &middot; Jan 2011 &ndash; Nov 2020 &middot; GPA 5.00</span></li>
+          </ul>
+        </div>
+        <div class="about-detail">
+          <h3 class="about-subhead">Technical focus</h3>
+          <dl class="focus-list">
+            <div><dt>AI and ML</dt><dd>Agentic AI, LLMs, federated learning, data science</dd></div>
+            <div><dt>Systems</dt><dd>Workflow automation, DevOps, parsing, databases, resource management</dd></div>
+            <div><dt>Embedded and security</dt><dd>Cybersecurity, ESP32, Teensy, TCP/Ethernet, GPS telemetry, interface engineering</dd></div>
+          </dl>
         </div>
       </div>
     </section>
@@ -119,7 +125,6 @@
 
         <article class="project-card reveal">
           <div class="project-topline"><span class="project-number">C</span><span class="project-status">AI system</span></div>
-          <div class="project-graphic graphic-nova" aria-hidden="true"><span></span><i></i><b></b></div>
           <div class="project-content">
             <h3>Nova AI</h3>
             <p>An AI-focused system exploring intelligent assistance and practical human–AI workflows.</p>
@@ -143,7 +148,6 @@
             <p>A resource-management concept that anticipates exam-driven demand and adapts allocation accordingly.</p>
             <ul class="tag-list"><li>Prediction</li><li>Resource management</li><li>Systems design</li></ul>
           </div>
-          <div class="mini-chart" aria-label="Illustrative adaptive resource curve"><i></i><i></i><i></i><i></i><i></i><i></i><span>adaptive allocation</span></div>
         </article>
       </div>
     </section>
@@ -176,12 +180,23 @@
         <h2 id="leadership-title">Leadership &amp; community</h2>
       </div>
       <div class="leadership-grid">
-        <article class="lead-card reveal">
-          <span class="lead-icon" aria-hidden="true">R&amp;D</span>
-          <p class="lead-label">Leadership</p>
-          <h3>Executive Director, Research & Development</h3>
-          <p>MIST Cyber Security Club</p>
-        </article>
+        <div class="role-stack">
+          <article class="lead-card lead-card-role reveal">
+            <p class="lead-label">Leadership</p>
+            <h3>Executive Director, Research &amp; Development</h3>
+            <p>MIST Cyber Security Club</p>
+          </article>
+          <article class="community-role reveal">
+            <p class="lead-label">Community role</p>
+            <h3>Associate — Digital Solution</h3>
+            <p>MIST Career Club</p>
+          </article>
+          <article class="community-role reveal">
+            <p class="lead-label">Community role</p>
+            <h3>Junior Executive — Online Management</h3>
+            <p>MIST Photographic Society</p>
+          </article>
+        </div>
         <article class="lead-card achievement reveal">
           <a class="certificate-link certificate-link-compact" href="assets/certificates/bcs-ctf-2026.png?v=2" target="_blank" rel="noreferrer">
             <img class="certificate-image" src="assets/certificates/bcs-ctf-2026.png?v=2" alt="BCS CTF 2026 certificate showing global team rank 8" loading="lazy">
@@ -193,18 +208,6 @@
           <p>Global team rank #8 in the 48-hour BCS CTF cybersecurity competition.</p>
         </article>
       </div>
-      <div class="community-roles reveal" aria-label="Additional community roles">
-        <article class="community-role">
-          <p class="lead-label">Community role</p>
-          <h3>Associate — Digital Solution</h3>
-          <p>MIST Career Club</p>
-        </article>
-        <article class="community-role">
-          <p class="lead-label">Community role</p>
-          <h3>Junior Executive — Online Management</h3>
-          <p>MIST Photographic Society</p>
-        </article>
-      </div>
     </section>
 
     <section class="section contact-section" id="contact" aria-labelledby="contact-title">
@@ -214,8 +217,8 @@
       </div>
       <div class="contact-links reveal">
         <a href="mailto:thearianawshin@gmail.com"><span>Email</span><span>thearianawshin@gmail.com</span></a>
-        <a href="https://www.linkedin.com/in/aria-ashka-a87b2a395/" target="_blank" rel="noreferrer"><span>LinkedIn</span><span>Profile</span></a>
-        <a href="https://github.com/ashka12-del" target="_blank" rel="noreferrer"><span>GitHub</span><span>Profile</span></a>
+        <a href="https://www.linkedin.com/in/aria-ashka-a87b2a395/" target="_blank" rel="noreferrer"><span>LinkedIn</span><span>linkedin.com/in/aria-ashka-a87b2a395</span></a>
+        <a href="https://github.com/ashka12-del" target="_blank" rel="noreferrer"><span>GitHub</span><span>github.com/ashka12-del</span></a>
       </div>
     </section>
   </main>
