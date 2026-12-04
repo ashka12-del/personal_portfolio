@@ -59,7 +59,8 @@ const galleries = {
       { src: 'assets/projects/neurogoru-dashboard-ui.jpg', caption: 'Live telemetry dashboard' },
       { src: 'assets/projects/neurogoru-map-ui.png', caption: 'GPS map and virtual fence' },
       { src: 'assets/projects/neurogoru-alerts-ui.png', caption: 'Alerts view' },
-      { src: 'assets/projects/neurogoru-history-ui.png', caption: 'Telemetry history' }
+      { src: 'assets/projects/neurogoru-history-ui.png', caption: 'Telemetry history' },
+      { src: 'assets/projects/neurogoru-hardware.jpg', caption: 'Hardware prototype' }
     ]
   }
 };
